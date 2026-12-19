@@ -3,6 +3,8 @@
 **Course:** Database Systems  
 **Database:** PostgreSQL  
 **Application integration:** Python / PyQt6 / psycopg2
+**Student name** Emanie Beckley
+**ID** 5290
 
 ## Brief alignment
 The Database Systems brief requires the database for the same system selected in OOP 1. This package provides the HCMS relational schema and its Python/PyQt6 integration.
