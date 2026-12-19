@@ -1,0 +1,3 @@
+# Known scope and next steps
+
+The GUI includes CRUD screens for patient, doctor, appointment, medical record, prescription header, laboratory request, inventory and invoice header. The database also includes medication catalogue, prescription items, invoice line items, payments and audit history; dedicated GUI screens for these child workflows are future enhancements. Login authenticates users, but role-specific operation permissions still need implementation. Add validated foreign-key pickers, stronger form validation, audit review, backup/restore, privacy/security controls and independent clinical/legal review before any real deployment.
